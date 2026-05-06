@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vandana | QA Analyst | Aspiring Cloud Engineer (AWS)</title>
+
+<style>
+/* =====================
+   BASE STYLE
+===================== */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  transition: 0.3s;
+  background: #f4f7fb;
+  color: #111;
+}
+
+/* DARK MODE */
+body.dark {
+  background: #0f172a;
+  color: #e2e8f0;
+}
+
+/* HERO */
+.hero {
+  text-align: center;
+  padding: 80px 20px;
+  background: linear-gradient(135deg, #2563eb, #1e3a8a);
+  color: white;
+  animation: fadeIn 1s ease-in-out;
+}
+
+.hero h1 {
+  font-size: 42px;
+}
+
+.hero p {
+  font-size: 18px;
+  opacity: 0.9;
+}
+
+/* BUTTONS */
+.btn {
+  padding: 10px 18px;
+  margin: 8px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: bold;
+  display: inline-block;
+  transition: 0.3s;
+}
+
+.btn-primary {
+  background: white;
+  color: #2563eb;
+}
+
+.btn-primary:hover {
+  background: #e0e7ff;
+}
+
+.btn-outline {
+  border: 2px solid white;
+  color: white;
+}
+
+.btn-outline:hover {
+  background: white;
+  color: #2563eb;
+}
+
+/* SECTIONS */
+section {
+  max-width: 900px;
+  margin: 20px auto;
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+  animation: slideUp 0.6s ease-in-out;
+}
+
+body.dark section {
+  background: #1e293b;
+}
+
+/* SKILLS */
+.skills span {
+  display: inline-block;
+  background: #dbeafe;
+  color: #1e3a8a;
+  padding: 8px 12px;
+  margin: 5px;
+  border-radius: 20px;
+  font-size: 13px;
+}
+
+body.dark .skills span {
+  background: #334155;
+  color: #e2e8f0;
+}
+
+/* PROJECT */
+.project {
+  padding: 12px;
+  margin: 10px 0;
+  border-left: 4px solid #2563eb;
+  background: #f8fafc;
+  border-radius: 6px;
+}
+
+body.dark .project {
+  background: #0f172a;
+}
+
+/* BADGE */
+.badge {
+  display: inline-block;
+  background: #22c55e;
+  color: white;
+  padding: 4px 10px;
+  font-size: 12px;
+  border-radius: 20px;
+}
+
+/* DARK MODE BUTTON */
+.toggle {
+  position: fixed;
+  top: 15px;
+  right: 15px;
+  background: #111;
+  color: white;
+  padding: 8px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 15px;
+  background: #111827;
+  color: white;
+}
+
+/* ANIMATIONS */
+@keyframes fadeIn {
+  from {opacity: 0;}
+  to {opacity: 1;}
+}
+
+@keyframes slideUp {
+  from {transform: translateY(20px); opacity: 0;}
+  to {transform: translateY(0); opacity: 1;}
+}
+
+/* MOBILE */
+@media(max-width:600px){
+  .hero h1 { font-size: 28px; }
+}
+</style>
+</head>
+
+<body>
+
+<div class="toggle" onclick="toggleDark()">🌙 Mode</div>
+
+<header class="hero">
+  <h1>Hi, I'm Vandana 👋</h1>
+  <p>QA Engineer | AWS Cloud | Linux | DevOps Basics</p>
+
+  <div>
+    <a href="https://github.com/cloudcomputingvandana-crypto" class="btn btn-primary" target="_blank">GitHub</a>
+    <a href="https://www.linkedin.com/in/peddareddi-vandana-80a2331b5" class="btn btn-outline" target="_blank">LinkedIn</a>
+  </div>
+
+  <br>
+
+  <!-- Resume Button -->
+  <a href="resume.pdf" class="btn btn-primary" download>📄 Download Resume</a>
+</header>
+
+<section>
+  <h2>About Me</h2>
+  <p>
+    QA with 3.5 years of experience transitioning into Cloud Computing.
+    Hands-on experience in AWS EC2, Linux, API,troubleshooting, Networking, and GitHub and multi cloud.
+    Passionate about DevOps and cloud automation.
+  </p>
+</section>
+
+<section>
+  <h2>Skills</h2>
+  <div class="skills">
+    <span>AWS EC2</span>
+    <span>S3</span>
+    <span>Linux</span>
+    <span>Networking</span>
+    <span>QA Testing</span>
+    <span>API Testing</span>
+    <span>GitHub</span>
+    <span>DevOps Basics</span>
+    <span>Python Basics</span>
+    <span>Troubleshooting</span>
+  </div>
+</section>
+
+<section>
+  <h2>Projects</h2>
+
+  <div class="project">
+    <h3>AWS EC2 Deployment <span class="badge">LIVE</span></h3>
+    <p>Deployed static website using Ubuntu EC2 instance with Apache server.</p>
+  </div>
+
+  <div class="project">
+    <h3>Linux Server Setup</h3>
+    <p>Installed and configured Apache server and hosted web application.</p>
+  </div>
+
+  <div class="project">
+    <h3>API Testing (Postman)</h3>
+    <p>Validated APIs, status codes, and backend responses using Postman.</p>
+  </div>
+</section>
+
+<section>
+  <h2>Contact</h2>
+  <p>Email: cloudcomputing.vandana@gmail.com</p>
+  <p>Open to Cloud | DevOps | QA Automation roles</p>
+</section>
+
+<footer>
+  © 2026 Vandana | Built on AWS EC2 🚀
+</footer>
+
+<script>
+function toggleDark(){
+  document.body.classList.toggle("dark");
+}
+</script>
+
+</body>
+</html>
